@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCHE_ExtractChemfuel>150 Sprit entnehmen</VCHE_ExtractChemfuel>
+    <VCHE_ExtractChemfuelDesc>Entnimm 150 Sprit aus dem Tank. Ein Kolonist wird kommen und ihn abfüllen.</VCHE_ExtractChemfuelDesc>
+
+    <VCHE_ExtractDeepchem>150 Tiefenchem entnehmen</VCHE_ExtractDeepchem>
+    <VCHE_ExtractDeepchemDesc>Entnimm 150 Tiefenchem aus dem Tank. Ein Kolonist wird kommen und es abfüllen.</VCHE_ExtractDeepchemDesc>
+
+    <VCHE_CantRefine>Raffinieren nicht möglich: Tanks sind voll</VCHE_CantRefine>
+    <VCHE_CantPump>Pumpen nicht möglich: Tanks sind voll</VCHE_CantPump>
+
+    <VCHE_CantPlaceHere>Die Tiefenchempumpe kann nur auf einem Tiefenchemvorkommen platziert werden. Benutze einen Tiefenscanner, um Vorkommen zu finden.</VCHE_CantPlaceHere>
+
+    <!-- The valve keys without Desc are button labels, so they are kept short. -->
+    <VCHE_ChemValve>Spritfluss ein/aus</VCHE_ChemValve>
+    <VCHE_ChemValveDesc>Schaltet den Spritfluss ein/aus. Ein Kolonist wird kommen und das Ventil öffnen oder schließen.</VCHE_ChemValveDesc>
+
+    <VCHE_DeepChemValve>Tiefenchemfluss ein/aus</VCHE_DeepChemValve>
+    <VCHE_DeepChemValveDesc>Schaltet den Tiefenchemfluss ein/aus. Ein Kolonist wird kommen und das Ventil öffnen oder schließen.</VCHE_DeepChemValveDesc>
+</LanguageData>

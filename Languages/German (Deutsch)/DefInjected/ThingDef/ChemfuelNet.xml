@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCHE_ChemfuelPipe.label>Spritrohr</VCHE_ChemfuelPipe.label>
+    <VCHE_ChemfuelPipe.description>Stahlrohre, die Sprit von Tiefenchemraffinerien zur Lagerung in Sprittanks befördern oder zu spritbetriebenen Bauwerken, die dadurch automatisch betankt werden.</VCHE_ChemfuelPipe.description>
+    <VCHE_UndergroundChemfuelPipe.label>verstecktes Spritrohr</VCHE_UndergroundChemfuelPipe.label>
+    <VCHE_UndergroundChemfuelPipe.description>Versteckte Stahlrohre, die Sprit von Tiefenchemraffinerien zur Lagerung in Sprittanks befördern oder zu spritbetriebenen Bauwerken, die dadurch automatisch betankt werden.</VCHE_UndergroundChemfuelPipe.description>
+    <VCHE_ChemfuelValve.label>Spritventil</VCHE_ChemfuelValve.label>
+    <VCHE_ChemfuelValve.description>Schaltet den Spritfluss ein/aus.</VCHE_ChemfuelValve.description>
+    <PS_ChemfuelTank.label>Sprittank</PS_ChemfuelTank.label>
+    <PS_ChemfuelTank.description>Ein industrieller Flüssigkeitstank zur Lagerung von Sprit, der über das Spritrohrnetz geliefert wird. Bei Bedarf kann die Entnahme von Sprit aus dem Tank angeordnet werden. Schon bei leichten Schäden entzünden sich die austretenden Dämpfe sehr schnell zu einem Feuerball. Die Größe der Explosion hängt von der gelagerten Menge ab.</PS_ChemfuelTank.description>
+    <VCHE_ChemfuelTap.label>Sprit-Zapfstelle</VCHE_ChemfuelTap.label>
+    <VCHE_ChemfuelTap.description>Ein trichterartiges Auffangbecken, in das regelmäßig Sprit aus den Tanks abgefüllt wird, um ihn später zu verwenden.</VCHE_ChemfuelTap.description>
+    <VCHE_ChemfuelDrain.label>Sprit-Einfüllstelle</VCHE_ChemfuelDrain.label>
+    <VCHE_ChemfuelDrain.description>Ein trichterartiges Becken, über das Sprit in das Rohrnetz eingespeist wird, um angeschlossene Tanks zu füllen.</VCHE_ChemfuelDrain.description>
+</LanguageData>

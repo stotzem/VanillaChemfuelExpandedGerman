@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCHE_DeepchemPipe.label>Tiefenchemrohr</VCHE_DeepchemPipe.label>
+    <VCHE_DeepchemPipe.description>Schwere Stahlrohre, die den als Tiefenchem bekannten Schlamm von Tiefenchempumpen zu Raffinerien oder zur Lagerung in Tiefenchemtanks befördern.</VCHE_DeepchemPipe.description>
+    <VCHE_UndergroundDeepchemPipe.label>verstecktes Tiefenchemrohr</VCHE_UndergroundDeepchemPipe.label>
+    <VCHE_UndergroundDeepchemPipe.description>Versteckte schwere Stahlrohre, die den als Tiefenchem bekannten Schlamm von Tiefenchempumpen zu Raffinerien oder zur Lagerung in Tiefenchemtanks befördern.</VCHE_UndergroundDeepchemPipe.description>
+    <VCHE_DeepchemValve.label>Tiefenchemventil</VCHE_DeepchemValve.label>
+    <VCHE_DeepchemValve.description>Schaltet den Tiefenchemfluss ein/aus.</VCHE_DeepchemValve.description>
+    <PS_DeepchemTank.label>Tiefenchemtank</PS_DeepchemTank.label>
+    <PS_DeepchemTank.description>Ein schwerer industrieller Schlammtank zur Lagerung von Tiefenchem, das über das Tiefenchemrohrnetz geliefert wird. Bei Bedarf kann die Entnahme aus dem Tank angeordnet werden. Schon bei leichten Schäden entzünden sich die austretenden Dämpfe sehr schnell zu einem Feuerball. Die Größe der Explosion hängt von der gelagerten Menge ab.</PS_DeepchemTank.description>
+    <PS_DeepchemRefinery.label>Tiefenchemraffinerie</PS_DeepchemRefinery.label>
+    <PS_DeepchemRefinery.description>Eine komplexe Maschine, die über Tiefenchemrohre geliefertes Tiefenchem zu flüssigem Sprit raffiniert. Ist kein Abfluss vorhanden, wird der Sprit automatisch in Kanister abgefüllt. Ist die Raffinerie über Spritrohre mit einem Tank oder einer Zapfstelle verbunden, wird das fertige Produkt zur Lagerung oder Ausgabe dorthin geleitet.</PS_DeepchemRefinery.description>
+    <VCHE_DeepchemPumpjack.label>Tiefenchempumpe</VCHE_DeepchemPumpjack.label>
+    <VCHE_DeepchemPumpjack.description>Eine Bohranlage zum Fördern von Tiefenchem aus den Tiefen der Erdkruste. Benutze einen Tiefenscanner, um Vorkommen zu finden. Tiefenchem kann anschließend zu Sprit raffiniert werden. Kann neu positioniert werden.</VCHE_DeepchemPumpjack.description>
+    <VCHE_DeepchemTap.label>Tiefenchem-Zapfstelle</VCHE_DeepchemTap.label>
+    <VCHE_DeepchemTap.description>Ein trichterartiges Auffangbecken, in das regelmäßig Tiefenchem aus den Tanks abgefüllt wird, um es später zu verwenden.</VCHE_DeepchemTap.description>
+    <VCHE_DeepchemDrain.label>Tiefenchem-Einfüllstelle</VCHE_DeepchemDrain.label>
+    <VCHE_DeepchemDrain.description>Ein trichterartiges Becken, über das Tiefenchem in das Rohrnetz eingespeist wird, um angeschlossene Tanks zu füllen.</VCHE_DeepchemDrain.description>
+</LanguageData>

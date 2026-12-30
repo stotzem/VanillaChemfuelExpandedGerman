@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+    <packageId>keitetsu.VanillaChemfuelExpanded.german</packageId>
+    <name>Vanilla Chemfuel Expanded German / Deutsch (1.7)</name>
+    <author>keitetsu (stotzem)</author>
+    <modVersion>1.7.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>VanillaExpanded.VChemfuelE</packageId>
+            <displayName>Vanilla Chemfuel Expanded</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2792917473</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.VChemfuelE</li>
+    </loadAfter>
+    <description>German translation for Vanilla Chemfuel Expanded by Oskar Potocki.
+
+Deutsche Übersetzung für Vanilla Chemfuel Expanded von Oskar Potocki.</description>
+</ModMetaData>

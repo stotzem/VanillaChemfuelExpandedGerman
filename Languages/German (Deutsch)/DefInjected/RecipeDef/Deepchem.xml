@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VCHE_Make_ChemfuelFromDeepchem.label>Tiefenchem zu Sprit verarbeiten</VCHE_Make_ChemfuelFromDeepchem.label>
+    <VCHE_Make_ChemfuelFromDeepchem.description>Produziere Sprit durch Raffinieren von Tiefenchem.</VCHE_Make_ChemfuelFromDeepchem.description>
+    <VCHE_Make_ChemfuelFromDeepchem.jobString>Raffiniert Tiefenchem zu Sprit.</VCHE_Make_ChemfuelFromDeepchem.jobString>
+</LanguageData>
